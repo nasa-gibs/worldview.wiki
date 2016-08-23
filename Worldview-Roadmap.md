@@ -16,6 +16,9 @@
 * Download and lightweight analysis capabilities
 * Under-cursor "running data value"
 * Time series plots (could be related to "running data value")
+
+***
+
 # Secondary Goals
 * Save/share results
 * Ability to log in, save settings/ bookmarks, etc. via Earthdata Login
