@@ -1,5 +1,5 @@
 # Primary Goals
-* Exploration of full-resolution daily, multi-day, and swath-based imagery
+> * Exploration of full-resolution daily, multi-day, and swath-based imagery
 * Map
 * High-res / swath-based imagery support (e.g. AST_L1T)
 * Virtual globe support for terrain and data curtain rendering (Cesium related)
