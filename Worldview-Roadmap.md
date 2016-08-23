@@ -1,10 +1,10 @@
 # Primary Goals
 * Exploration of full-resolution daily, multi-day, and swath-based imagery
  * Map
-    * High-res / swath-based imagery support (e.g. AST_L1T)
-    * Virtual globe support for terrain and data curtain rendering (Cesium related)
+    * High-res / swath-based imagery support (e.g. [ASTER L1T granules](https://lpdaac.usgs.gov/dataset_discovery/aster/aster_products_table/ast_l1t))
+    * Virtual globe support for terrain and [data curtain](https://cesiumjs.org/demos/DataCurtains.html) rendering ([OpenLayers-Cesium integration](https://github.com/openlayers/ol3-cesium))
     * Support for external map sources (not through GIBS, e.g. add your own WMS layer)
-    * Search box / gazetteer (OMNI search)
+    * Search box / gazetteer (aka "OMNI search" ability to search all things)
     * Align imagery at the anti-meridian/dateline so that one day is adjacent to the next day
  * Time handling
     * Play button / animation frame builder
@@ -12,18 +12,18 @@
     * Natural hazards events feed
 * Comparison of imagery
     * Arbitrary A-B comparisons
-    * Superview of some sort
+    * "Superview": a matrix of thumbnails comparing different layers across different time steps
 * Download and lightweight analysis capabilities
     * Under-cursor "running data value"
-    * Time series plots (could be related to "running data value")
+    * Time series plots (something very similar implemented by [Snow Inspector](https://apps.hydroshare.org/apps/snow-inspector/)) (could be related to "running data value")
 
 # Secondary Goals
 * Save/share results
-    * Ability to log in, save settings/ bookmarks, etc. via Earthdata Login
-    * Saving of imagery with custom palettes
+    * Ability to show preview of Worldview map when permalinks are shared (e.g., [Open Graph protocol](http://opengraphprotocol.org/) support)
     * In-app social capability to share with others
+    * Ability to log in, save settings / bookmarks, etc. via Earthdata Login
     * Embedding / Worldview widget
-    * Annotations for image download (scale, legend, etc.)
+    * Annotations for image download (scale bar, legend, time stamp etc.)
 * Educate
     * "What's New / Featured" capability
     * Tutorials/guidance on how to use Worldview
