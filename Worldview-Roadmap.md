@@ -7,14 +7,14 @@
     * Search box / gazetteer (aka "OMNI search" ability to search all things)
     * Align imagery at the anti-meridian/dateline so that one day is adjacent to the next day
  * Time handling
-    * Play button / animation frame builder
+    * Play button / animation frame builder (**In progress**)
  * Discovery
-    * Natural hazards events feed
+    * Natural hazards events feed (Complete! Visit [https://worldview.earthdata.nasa.gov](https://worldview.earthdata.nasa.gov) to check out the new Events feed!)
 * Comparison of imagery
     * Arbitrary A-B comparisons
     * "Superview": a matrix of thumbnails comparing different layers across different time steps
 * Download and lightweight analysis capabilities
-    * Under-cursor "running data value"
+    * Under-cursor "running data value" (**In progress**)
     * Time series plots (something very similar implemented by [Snow Inspector](https://apps.hydroshare.org/apps/snow-inspector/)) (could be related to "running data value")
 
 # Secondary Goals
