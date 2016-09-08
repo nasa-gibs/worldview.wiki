@@ -3,6 +3,7 @@
  * Map
     * High-res / swath-based imagery support (e.g. [ASTER L1T granules](https://lpdaac.usgs.gov/dataset_discovery/aster/aster_products_table/ast_l1t))
     * Virtual globe support for terrain and [data curtain](https://cesiumjs.org/demos/DataCurtains.html) rendering ([OpenLayers-Cesium integration](https://github.com/openlayers/ol3-cesium))
+    * Client-side rendering of vector-based layers (e.g., ocean currents, surface winds, fire points)
     * Support for external map sources (not through GIBS, e.g. add your own WMS layer)
     * Search box / gazetteer (aka "OMNI search" ability to search all things)
     * Align imagery at the anti-meridian/dateline so that one day is adjacent to the next day
