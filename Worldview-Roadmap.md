@@ -27,4 +27,4 @@
     * Annotations for image download (scale bar, legend, time stamp etc.)
 * Educate
     * "What's New / Featured" capability
-    * Tutorials/guidance on how to use Worldview
+    * Tutorials/guidance on how to use Worldview including "human readable" layer descriptions
