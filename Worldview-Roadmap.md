@@ -8,9 +8,9 @@
     * Search box / gazetteer (aka "OMNI search" ability to search all things)
     * Align imagery at the anti-meridian/dateline so that one day is adjacent to the next day
  * Time handling
-    * Play button / animation frame builder (**In progress**)
+    * Play button / animation frame builder (**Complete - 31 October 2016! Check out the [Yosemite Rim Fire](http://go.nasa.gov/2f6JriU) or an [iceberg calving from Antarctica's Pine Island Glacier](http://go.nasa.gov/2f7fpOQ)**)
  * Discovery
-    * Natural hazards events feed (**Complete! Visit [Worldview](https://worldview.earthdata.nasa.gov) to check out the new Events feed!**)
+    * Natural hazards events feed (**Complete - 24 August 2016! Visit [Worldview](https://worldview.earthdata.nasa.gov) to check out the new Events feed!**)
 * Comparison of imagery
     * Arbitrary A-B comparisons
     * "Superview": a matrix of thumbnails comparing different layers across different time steps
