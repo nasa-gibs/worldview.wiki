@@ -28,3 +28,4 @@
 * Educate
     * "What's New / Featured" capability
     * Tutorials/guidance on how to use Worldview including "human readable" layer descriptions
+    * Provide in-app spacecraft instrument status to make it clear when data is available
