@@ -6,7 +6,7 @@
     * Client-side rendering of vector-based layers (e.g., ocean currents, surface winds, fire points)
     * Support for external map sources (not through GIBS, e.g. add your own WMS layer)
     * Search box / gazetteer (aka "OMNI search" ability to search all things)
-    * Align imagery at the anti-meridian/dateline so that one day is adjacent to the next day (**In progress**)
+    * Align imagery at the anti-meridian/dateline so that one day is adjacent to the next day (**Complete - 30 March 2017!**)
  * Time handling
     * Play button / animation frame builder (**Complete - 31 October 2016! Check out the [Yosemite Rim Fire](http://go.nasa.gov/2f6JriU) or an [iceberg calving from Antarctica's Pine Island Glacier](http://go.nasa.gov/2f7fpOQ)**)
  * Discovery
@@ -15,7 +15,7 @@
     * Arbitrary A-B comparisons
     * "Superview": a matrix of thumbnails comparing different layers across different time steps
 * Download and lightweight analysis capabilities
-    * Under-cursor "running data value" (**In progress**)
+    * Under-cursor "running data value" (**Complete - 30 March 2017!**)
     * Time series plots (something very similar implemented by [Snow Inspector](https://apps.hydroshare.org/apps/snow-inspector/)) (could be related to "running data value")
 
 # Secondary Goals
