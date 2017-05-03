@@ -1,16 +1,19 @@
 # Primary Goals
 * Exploration of full-resolution daily, multi-day, and swath-based imagery
  * Map
-    * High-res / swath-based imagery support (e.g. [ASTER L1T granules](https://lpdaac.usgs.gov/dataset_discovery/aster/aster_products_table/ast_l1t))
+    * High-resolution / swath-based imagery support (e.g. [ASTER L1T granules](https://lpdaac.usgs.gov/dataset_discovery/aster/aster_products_table/ast_l1t))
     * Virtual globe support for terrain and [data curtain](https://cesiumjs.org/demos/DataCurtains.html) rendering ([OpenLayers-Cesium integration](https://github.com/openlayers/ol3-cesium))
-    * Client-side rendering of vector-based layers (e.g., ocean currents, surface winds, fire points)
+    * Client-side rendering and interrogation of vector-based layers (e.g., ocean currents, surface winds, fire points)
     * Support for external map sources (not through GIBS, e.g. add your own WMS layer)
     * Search box / gazetteer (aka "OMNI search" ability to search all things)
     * Align imagery at the anti-meridian/dateline so that one day is adjacent to the next day (**Complete - 30 March 2017!**)
  * Time handling
     * Play button / animation frame builder (**Complete - 31 October 2016! Check out the [Yosemite Rim Fire](http://go.nasa.gov/2f6JriU) or an [iceberg calving from Antarctica's Pine Island Glacier](http://go.nasa.gov/2f7fpOQ)**)
+    * Provide a better way to represent layers of differing temporal ranges (e.g. Weekly, 8 Day, Monthly, 3 Month, Annual, Seasonal etc.)
+    * Ability to present a temporal range of vector data (e.g. fire points over several days)
  * Discovery
     * Natural hazards events feed (**Complete - 24 August 2016! Visit [Worldview](https://worldview.earthdata.nasa.gov) to check out the new Events feed!**)
+       * Display major historical natural events including events which have many dates (e.g. iceberg tracking, volcanic events)
 * Comparison of imagery
     * Arbitrary A-B comparisons
     * "Superview": a matrix of thumbnails comparing different layers across different time steps
