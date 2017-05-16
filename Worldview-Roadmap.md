@@ -11,9 +11,11 @@
        * Play button / animation frame builder (**Complete - 31 October 2016! Check out the [Yosemite Rim Fire](http://go.nasa.gov/2f6JriU) or an [iceberg calving from Antarctica's Pine Island Glacier](http://go.nasa.gov/2f7fpOQ)**)
        * Provide a better way to represent layers of differing temporal ranges (e.g. Weekly, 8 Day, Monthly, 3 Month, Annual, Seasonal etc.)
        * Ability to present a temporal range of vector data (e.g. fire points over several days)
+   * Product handling
+       * Ability to toggle relevant units for a given product (e.g., degrees Celsius, Kelvin, Fahrenheit for temperature) and display tick marks [(#67)](https://github.com/nasa-gibs/worldview/issues/67)
+       * Ability to display "invisible" data flags which exist within certain products [(#115)](https://github.com/nasa-gibs/worldview/issues/115)
  * Discovery
-    * Natural hazards events feed (**Complete - 24 August 2016! Visit [Worldview](https://worldview.earthdata.nasa.gov) to check out the new Events feed!**)
-       * Display major historical natural events including events which have many dates (e.g. iceberg tracking, volcanic events)
+    * Display major historical natural events including events which have many dates (e.g. iceberg tracking, volcanic events)
 * Comparison of imagery
     * Arbitrary A-B comparisons
     * "Superview": a matrix of thumbnails comparing different layers across different time steps
@@ -29,6 +31,7 @@
     * Embedding / Worldview widget
     * Annotations for image download (scale bar, legend, time stamp etc.)
 * Educate
-    * "What's New / Featured" capability
-    * Tutorials/guidance on how to use Worldview including "human readable" layer descriptions
-    * Provide in-app spacecraft instrument status to make it clear when data is available
+    * Tutorials/guidance on how to use Worldview including "human readable" layer descriptions [(#65)](https://github.com/nasa-gibs/worldview/issues/65)
+    * "Auto-play events" mode for use with NASA Hyperwall or kiosks [(#284)](https://github.com/nasa-gibs/worldview/issues/284)
+    * "What's New / Featured" capability (**Complete - [16 May 2017](https://github.com/nasa-gibs/worldview/releases/tag/1.4.4)**)
+    * Provide in-app spacecraft instrument status to make it clear when data is unavailable (**Complete - [16 May 2017](https://github.com/nasa-gibs/worldview/releases/tag/1.4.4)**)
