@@ -29,7 +29,7 @@
     * In-app social capability to share with others
     * Ability to log in, save settings / bookmarks, etc. via Earthdata Login
     * Embedding / Worldview widget
-    * Annotations for image download (scale bar, legend, time stamp etc.) [(#207)](https://github.com/nasa-gibs/worldview/issues/207)
+    * Annotations for image capture (scale bar, legend, time stamp etc.) [(#207)](https://github.com/nasa-gibs/worldview/issues/207) and capturing across the dateline [(#239)](https://github.com/nasa-gibs/worldview/issues/239)
 * Educate
     * Tutorials/guidance on how to use Worldview including "human readable" layer descriptions [(#65)](https://github.com/nasa-gibs/worldview/issues/65)
     * "Auto-play events" mode for use with NASA Hyperwall or kiosks [(#284)](https://github.com/nasa-gibs/worldview/issues/284)
