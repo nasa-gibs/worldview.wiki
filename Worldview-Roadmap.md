@@ -26,7 +26,7 @@
 # Secondary Goals
 * Save/share results
     * Ability to show preview of Worldview map when permalinks are shared (e.g., [Open Graph protocol](http://opengraphprotocol.org/) support)
-    * In-app social capability to share with others
+    * In-app social capability to share with others [(#140)](https://github.com/nasa-gibs/worldview/issues/140)
     * Ability to log in, save settings / bookmarks, etc. via Earthdata Login
     * Embedding / Worldview widget
     * Annotations for image capture (scale bar, legend, time stamp etc.) [(#207)](https://github.com/nasa-gibs/worldview/issues/207) and capturing across the dateline [(#239)](https://github.com/nasa-gibs/worldview/issues/239)
