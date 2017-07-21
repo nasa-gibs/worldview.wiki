@@ -17,7 +17,7 @@
  * Discovery
     * Display major historical natural events including events which have many dates (e.g. iceberg tracking, volcanic events)
 * Comparison of imagery
-    * Arbitrary A-B comparisons
+    * Arbitrary A-B comparisons [(#107)](https://github.com/nasa-gibs/worldview/issues/107)
     * "Superview": a matrix of thumbnails comparing different layers across different time steps
 * Download and lightweight analysis capabilities
     * Under-cursor "running data value" (**Complete - 30 March 2017!**)
